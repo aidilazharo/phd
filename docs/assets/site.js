@@ -31,7 +31,7 @@ function render() {
   const query = search.value.trim().toLowerCase();
   let count = 0;
   for (const item of items) {
-    const visible = (category === 'all' || item.dataset.category === category) && item.textContent.toLowerCase().includes(query);
+    const visible = (category === 'all' || item.dataset.category.split(/\s+/).includes(category)) && item.textContent.toLowerCase().includes(query);
     item.hidden = !visible;
     if (visible) count++;
   }
@@ -46,3 +46,8 @@ filters.querySelectorAll('button').forEach(button => button.addEventListener('cl
 }));
 search.addEventListener('input', render);
 render();
+// Topic shortcuts select the archive filter before scrolling.
+document.querySelectorAll('[data-archive-filter]').forEach(link => link.addEventListener('click', () => {
+  const button = Array.from(filters.querySelectorAll('button')).find(b => b.dataset.filter === link.dataset.archiveFilter);
+  if (button) { search.value = ''; button.click(); }
+}));

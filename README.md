@@ -30,3 +30,7 @@ Edit docs/index.html, docs/assets/site.css and docs/assets/site.js. Archived art
   - LinkedIn: https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/linkedin.svg
   - WordPress: https://github.com/simple-icons/simple-icons/blob/develop/icons/wordpress.svg
 - A complete migration requires a WordPress WXR export and media archive, plus a LinkedIn PDF/data export and approved original logos. Do not commit private export data to this public repository.
+
+## Content categories
+
+Eight topic sections and a searchable multi-category archive. All ten logo assets and original article links are preserved. Legacy anchors remain compatible. Empty categories are presented as interests rather than fabricated articles.
