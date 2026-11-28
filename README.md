@@ -34,3 +34,7 @@ Edit docs/index.html, docs/assets/site.css and docs/assets/site.js. Archived art
 ## Content categories
 
 Eight topic sections and a searchable multi-category archive. All ten logo assets and original article links are preserved. Legacy anchors remain compatible. Empty categories are presented as interests rather than fabricated articles.
+
+## Professional portfolio update
+
+The public-facing career timeline, education, professional recognition and skills were summarized from the owner-provided résumé and self-introduction. Eleven roles and four education entries are included. NEC uses the year 2023 only because the CV and appointment letter differ on the start month; the current employment status is not independently verified. The seven organization marks in `docs/assets/logos/profile-organizations.webp` are cropped from the provided documents, with no certificate identifiers, QR codes or contract text. Earlier technology marks are preserved. Salary, home addresses, telephone, personal email, raw source documents, contract terms, internal roadmaps and unverified prospective affiliations are deliberately excluded. The logos identify documented experience and education, not endorsements. Other employers remain text-only until approved artwork is provided.
