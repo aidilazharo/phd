@@ -42,3 +42,9 @@ The public-facing career timeline, education, professional recognition and skill
 ## Minimal layout
 
 Simplified to a single-column editorial portfolio with compact topic navigation, no decorative hero artwork, plain content sections, responsive layouts and retained dark mode. Career and education content, technology and organization logos, archive filters, and legacy anchors remain intact.
+
+## Design benchmark and transparent logos
+
+The homepage prioritises introduction, experience, education, research and writing, with secondary topics and technical skills in native expandable sections. Design references reviewed: https://brittanychiang.com/, https://leerob.com/, https://www.joshwcomeau.com/, https://www.apple.com/, https://stripe.com/, https://linear.app/ and https://www.nngroup.com/articles/progressive-disclosure/. This is an original layout informed by their information hierarchy, not a copy of their assets or code.
+
+All displayed technology and social SVGs have no background or container padding. The seven institution/employer marks use a transparent indexed PNG sprite derived from the owner-provided artwork (96 × 252 px; white matte removed; fully transparent palette entry). Dark-mode contrast is supported without white logo panels. The favicon is also transparent. The former white-backed WebP sprite is replaced. Native details work without JavaScript; JavaScript opens linked topics on navigation. A standard-library validation script checks anchors, local assets and transparency before publication.

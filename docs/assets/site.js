@@ -9,7 +9,7 @@ try { storedTheme = localStorage.getItem('aa-theme'); } catch {}
 function setTheme(value) {
   root.dataset.theme = value;
   theme.setAttribute('aria-label', 'Switch to ' + (value === 'dark' ? 'light' : 'dark') + ' theme');
-  document.querySelector('meta[name="theme-color"]').content = value === 'dark' ? '#102222' : '#f5f4ef';
+  document.querySelector('meta[name="theme-color"]').content = value === 'dark' ? '#17191b' : '#ffffff';
 }
 setTheme(storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
 theme.hidden = false;
@@ -51,3 +51,23 @@ document.querySelectorAll('[data-archive-filter]').forEach(link => link.addEvent
   const button = Array.from(filters.querySelectorAll('button')).find(b => b.dataset.filter === link.dataset.archiveFilter);
   if (button) { search.value = ''; button.click(); }
 }));
+
+// Native details are keyboard accessible, and topic deep links open the relevant content.
+function revealTarget(hash) {
+  if (!hash || hash === '#') return;
+  let id; try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (!target) return;
+  const panel = target.matches('details') ? target : target.querySelector('details.topic-details') || target.closest('details');
+  if (panel) panel.open = true;
+  nav.querySelectorAll('a[href^="#"]').forEach(a => {
+    const current = a.hash === hash || (a.hash === '#categories' && !!target.closest('.topic-list'));
+    if (current) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
+  });
+}
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#"]');
+  if (link) revealTarget(link.hash);
+});
+window.addEventListener('hashchange', () => revealTarget(location.hash));
+revealTarget(location.hash);
