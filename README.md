@@ -38,3 +38,7 @@ Eight topic sections and a searchable multi-category archive. All ten logo asset
 ## Professional portfolio update
 
 The public-facing career timeline, education, professional recognition and skills were summarized from the owner-provided résumé and self-introduction. Eleven roles and four education entries are included. NEC uses the year 2023 only because the CV and appointment letter differ on the start month; the current employment status is not independently verified. The seven organization marks in `docs/assets/logos/profile-organizations.webp` are cropped from the provided documents, with no certificate identifiers, QR codes or contract text. Earlier technology marks are preserved. Salary, home addresses, telephone, personal email, raw source documents, contract terms, internal roadmaps and unverified prospective affiliations are deliberately excluded. The logos identify documented experience and education, not endorsements. Other employers remain text-only until approved artwork is provided.
+
+## Minimal layout
+
+Simplified to a single-column editorial portfolio with compact topic navigation, no decorative hero artwork, plain content sections, responsive layouts and retained dark mode. Career and education content, technology and organization logos, archive filters, and legacy anchors remain intact.
