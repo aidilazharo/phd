@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "repository": "aidilazharo/phd",
+  "branch": "main",
+  "history_complete": true,
+  "scope": "main and tagged release history; generated ledger commits excluded",
+  "releases": [],
+  "unreleased": {
+    "commit_count": 9,
+    "commits": [
+      {
+        "sha": "0a7dc4dd185ba47eb8ec15bcc0ce406bae149467",
+        "date": "2026-11-28T21:38:36Z",
+        "subject": "Initial commit"
+      },
+      {
+        "sha": "a76c349a215d53546eb8fdc1616c301cc4705c31",
+        "date": "2026-11-28T21:43:12Z",
+        "subject": "Build responsive engineering and research portfolio with Pages deployment"
+      },
+      {
+        "sha": "cca5793a7f557396c76274704b276d6ceb07c292",
+        "date": "2026-11-28T21:59:50Z",
+        "subject": "Expand professional profile, legacy content and local technology logos"
+      },
+      {
+        "sha": "8caaf5fd46681187296876e1fd85feaaf25ecc5e",
+        "date": "2026-11-28T22:10:12Z",
+        "subject": "Organize portfolio into eight topic categories with dedicated music and software sections"
+      },
+      {
+        "sha": "20febcb95aad194d552006ebb339f45586a4b65d",
+        "date": "2026-11-28T22:28:03Z",
+        "subject": "Add professional career, academic qualifications, healthcare experience and organization logos"
+      },
+      {
+        "sha": "cb51cffb3085152a91262c2e3cd1fc87d07e00b3",
+        "date": "2026-11-28T22:33:59Z",
+        "subject": "Simplify portfolio into clean compact editorial layout"
+      },
+      {
+        "sha": "e875efe60cd76769badb82721501598f1fe6fb6f",
+        "date": "2026-11-28T22:45:31Z",
+        "subject": "Refine portfolio information hierarchy and remove all logo backgrounds"
+      },
+      {
+        "sha": "845ef8bff2018104d97fd7802e24efa915272873",
+        "date": "2026-12-05T08:20:23Z",
+        "subject": "Add executable static website server runner"
+      },
+      {
+        "sha": "9c3f9d5914b1038feea90b864dc3aed90341e678",
+        "date": "2026-12-05T15:24:21Z",
+        "subject": "Add source-only implementation and verification backlog"
+      }
+    ],
+    "changes": [
+      "Initial commit",
+      "Build responsive engineering and research portfolio with Pages deployment",
+      "Expand professional profile, legacy content and local technology logos",
+      "Organize portfolio into eight topic categories with dedicated music and software sections",
+      "Add professional career, academic qualifications, healthcare experience and organization logos",
+      "Simplify portfolio into clean compact editorial layout",
+      "Refine portfolio information hierarchy and remove all logo backgrounds",
+      "Add executable static website server runner",
+      "Add source-only implementation and verification backlog"
+    ]
+  },
+  "draft_releases": []
+}
