@@ -4,10 +4,10 @@
   "branch": "main",
   "history_complete": true,
   "scope": "All commits reachable from main or commit tags; self-generated ledger commits excluded; unmerged untagged branches excluded.",
-  "total_commit_count": 9,
+  "total_commit_count": 10,
   "releases": [],
   "unreleased": {
-    "commit_count": 9,
+    "commit_count": 10,
     "commits": [
       {
         "sha": "0a7dc4dd185ba47eb8ec15bcc0ce406bae149467",
@@ -53,6 +53,11 @@
         "sha": "9c3f9d5914b1038feea90b864dc3aed90341e678",
         "date": "2026-12-05T23:24:21+08:00",
         "subject": "Add source-only implementation and verification backlog"
+      },
+      {
+        "sha": "5bd34dfb9ecbefc14c5b0750864b85bf1dbd0c47",
+        "date": "2026-12-16T16:21:55+08:00",
+        "subject": "chore: declare initial source version 0.0.1"
       }
     ],
     "changes": [
@@ -64,7 +69,8 @@
       "Simplify portfolio into clean compact editorial layout",
       "Refine portfolio information hierarchy and remove all logo backgrounds",
       "Add executable static website server runner",
-      "Add source-only implementation and verification backlog"
+      "Add source-only implementation and verification backlog",
+      "chore: declare initial source version 0.0.1"
     ],
     "changes_by_category": {
       "Updates": [
@@ -79,6 +85,9 @@
         "Add professional career, academic qualifications, healthcare experience and organization logos",
         "Add executable static website server runner",
         "Add source-only implementation and verification backlog"
+      ],
+      "Build, testing and maintenance": [
+        "chore: declare initial source version 0.0.1"
       ]
     }
   },
