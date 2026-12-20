@@ -53,7 +53,12 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Verify static site integrity and navigation"
       }
     },
     {
@@ -89,7 +94,12 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Enable guarded Codex repair and issue reconciliation"
       }
     },
     {
@@ -125,8 +135,32 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Audit portfolio content and responsive site layout"
       }
     }
-  ]
+  ],
+  "executionTemplate": {
+    "schema": 1,
+    "taskId": null,
+    "startedAt": null,
+    "endedAt": null,
+    "attemptCount": null,
+    "attemptCountSince": null,
+    "lastAttemptStartedAt": null,
+    "lastAttemptEndedAt": null,
+    "attemptStatus": "not_observed",
+    "developmentPlan": null,
+    "testPlan": null,
+    "testErrorLogs": null,
+    "modelsUsed": null,
+    "modelHistory": null,
+    "latestTaskCommit": null,
+    "appArea": null,
+    "taskSummary": null
+  }
 }
