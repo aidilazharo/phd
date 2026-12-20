@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "active-implementation-backlog",
   "scope": "phd",
-  "updated": "2026-12-05",
+  "updated": "2026-12-20",
   "purpose": "Source-only active implementation and verification queue; never store secrets or raw logs.",
   "statuses": [
     "pending",
@@ -19,131 +19,7 @@
     "No error means no automatic repair. Backlog items are not permission to change arbitrary code unattended.",
     "Close only verified matching GitHub issues; ATGV release-related closure requires verified release publication."
   ],
-  "tasks": [
-    {
-      "id": "PHD-001",
-      "priority": "P0",
-      "area": "quality",
-      "title": "Verify static site integrity and navigation",
-      "status": "verification_pending",
-      "implementationStatus": "unknown",
-      "codeCommitted": null,
-      "gitHash": null,
-      "commitDateTime": null,
-      "commitRepository": null,
-      "verificationStatus": "pending",
-      "verificationDateTime": null,
-      "verificationGitHash": null,
-      "acceptance": [
-        "Run existing validate_site.py, JavaScript syntax and sitemap XML validation; inspect links and assets."
-      ],
-      "dependsOn": [],
-      "sources": [
-        "Repository source and server workflow audit, 2026-12-05"
-      ],
-      "execution": {
-        "schema": 1,
-        "taskId": "PHD-001",
-        "startedAt": null,
-        "endedAt": null,
-        "attemptCount": null,
-        "attemptCountSince": null,
-        "lastAttemptStartedAt": null,
-        "lastAttemptEndedAt": null,
-        "attemptStatus": "not_observed",
-        "developmentPlan": null,
-        "testPlan": null,
-        "testErrorLogs": null,
-        "modelsUsed": null,
-        "modelHistory": null,
-        "latestTaskCommit": null,
-        "appArea": "quality",
-        "taskSummary": "Verify static site integrity and navigation"
-      }
-    },
-    {
-      "id": "PHD-002",
-      "priority": "P1",
-      "area": "quality",
-      "title": "Enable guarded Codex repair and issue reconciliation",
-      "status": "verification_pending",
-      "implementationStatus": "unknown",
-      "codeCommitted": null,
-      "gitHash": null,
-      "commitDateTime": null,
-      "commitRepository": null,
-      "verificationStatus": "pending",
-      "verificationDateTime": null,
-      "verificationGitHash": null,
-      "acceptance": [
-        "Reproduce a site regression, verify the fix on exact source, publish to main and close only matching verified issue."
-      ],
-      "dependsOn": [],
-      "sources": [
-        "Repository source and server workflow audit, 2026-12-05"
-      ],
-      "execution": {
-        "schema": 1,
-        "taskId": "PHD-002",
-        "startedAt": null,
-        "endedAt": null,
-        "attemptCount": null,
-        "attemptCountSince": null,
-        "lastAttemptStartedAt": null,
-        "lastAttemptEndedAt": null,
-        "attemptStatus": "not_observed",
-        "developmentPlan": null,
-        "testPlan": null,
-        "testErrorLogs": null,
-        "modelsUsed": null,
-        "modelHistory": null,
-        "latestTaskCommit": null,
-        "appArea": "quality",
-        "taskSummary": "Enable guarded Codex repair and issue reconciliation"
-      }
-    },
-    {
-      "id": "PHD-003",
-      "priority": "P1",
-      "area": "quality",
-      "title": "Audit portfolio content and responsive site layout",
-      "status": "verification_pending",
-      "implementationStatus": "unknown",
-      "codeCommitted": null,
-      "gitHash": null,
-      "commitDateTime": null,
-      "commitRepository": null,
-      "verificationStatus": "pending",
-      "verificationDateTime": null,
-      "verificationGitHash": null,
-      "acceptance": [
-        "Check current content, logo assets and responsive navigation without inventing academic or employment details."
-      ],
-      "dependsOn": [],
-      "sources": [
-        "Repository source and server workflow audit, 2026-12-05"
-      ],
-      "execution": {
-        "schema": 1,
-        "taskId": "PHD-003",
-        "startedAt": null,
-        "endedAt": null,
-        "attemptCount": null,
-        "attemptCountSince": null,
-        "lastAttemptStartedAt": null,
-        "lastAttemptEndedAt": null,
-        "attemptStatus": "not_observed",
-        "developmentPlan": null,
-        "testPlan": null,
-        "testErrorLogs": null,
-        "modelsUsed": null,
-        "modelHistory": null,
-        "latestTaskCommit": null,
-        "appArea": "quality",
-        "taskSummary": "Audit portfolio content and responsive site layout"
-      }
-    }
-  ],
+  "tasks": [],
   "executionTemplate": {
     "schema": 1,
     "taskId": null,
