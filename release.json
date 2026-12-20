@@ -4,10 +4,10 @@
   "branch": "main",
   "history_complete": true,
   "scope": "All commits reachable from main or commit tags; self-generated ledger commits excluded; unmerged untagged branches excluded.",
-  "total_commit_count": 10,
+  "total_commit_count": 12,
   "releases": [],
   "unreleased": {
-    "commit_count": 10,
+    "commit_count": 12,
     "commits": [
       {
         "sha": "0a7dc4dd185ba47eb8ec15bcc0ce406bae149467",
@@ -58,6 +58,16 @@
         "sha": "5bd34dfb9ecbefc14c5b0750864b85bf1dbd0c47",
         "date": "2026-12-16T16:21:55+08:00",
         "subject": "chore: declare initial source version 0.0.1"
+      },
+      {
+        "sha": "76c1f8815f08fcd8fa5104d688dadedec920c8e2",
+        "date": "2026-12-20T11:50:36+08:00",
+        "subject": "Standardize task execution tracking fields"
+      },
+      {
+        "sha": "78aaa708c16459dc5402a3856e99e43c5e0d66f4",
+        "date": "2026-12-20T12:15:02+08:00",
+        "subject": "Add model commit and task context fields to backlog"
       }
     ],
     "changes": [
@@ -70,7 +80,9 @@
       "Refine portfolio information hierarchy and remove all logo backgrounds",
       "Add executable static website server runner",
       "Add source-only implementation and verification backlog",
-      "chore: declare initial source version 0.0.1"
+      "chore: declare initial source version 0.0.1",
+      "Standardize task execution tracking fields",
+      "Add model commit and task context fields to backlog"
     ],
     "changes_by_category": {
       "Updates": [
@@ -79,12 +91,14 @@
         "Expand professional profile, legacy content and local technology logos",
         "Organize portfolio into eight topic categories with dedicated music and software sections",
         "Simplify portfolio into clean compact editorial layout",
-        "Refine portfolio information hierarchy and remove all logo backgrounds"
+        "Refine portfolio information hierarchy and remove all logo backgrounds",
+        "Standardize task execution tracking fields"
       ],
       "Features": [
         "Add professional career, academic qualifications, healthcare experience and organization logos",
         "Add executable static website server runner",
-        "Add source-only implementation and verification backlog"
+        "Add source-only implementation and verification backlog",
+        "Add model commit and task context fields to backlog"
       ],
       "Build, testing and maintenance": [
         "chore: declare initial source version 0.0.1"
