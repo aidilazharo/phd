@@ -5,7 +5,7 @@ Repository: `aidilazharo/phd`
 Generated from Git ancestry. Published means a GitHub release exists; tagged or draft is not proof of deployment.
 Schoolday platform markers are listed separately and do not imply store approval.
 
-Tracked source commits: **12**. Release groups: **0**.
+Tracked source commits: **13**. Release groups: **0**.
 
 ## Unreleased
 
@@ -29,3 +29,4 @@ Tracked source commits: **12**. Release groups: **0**.
 ### Build, testing and maintenance
 
 - chore: declare initial source version 0.0.1
+- chore: clear implementation backlog
